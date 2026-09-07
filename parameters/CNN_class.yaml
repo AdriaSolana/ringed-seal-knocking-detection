@@ -1,0 +1,28 @@
+seed: 42
+
+n_fft: 1024
+win_length: 256
+hop_length: 32
+
+train_split: 0.7
+val_split: 0.2
+test_split: 0.1
+
+hparams:
+  batch_size:
+    - 64
+    - 128
+    - 256
+  learning_rate:
+    - 0.0001
+    - 0.00001
+    - 0.000001
+  dropout:
+    - 0.1
+    - 0.5
+    - 0.7
+
+test_dirs: # Remove if random splits with test_split across all hydrophones
+  - HA
+
+save_path: ../db/Experiments/Results/ClassificationPipeline/CNN/hydro_splits/HA/1
