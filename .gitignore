@@ -1,0 +1,7 @@
+scripts/*.sh
+logs
+
+.ipynb_checkpoints
+__pycache__
+
+.env

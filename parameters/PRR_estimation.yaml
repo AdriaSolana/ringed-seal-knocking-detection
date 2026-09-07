@@ -1,0 +1,8 @@
+low_prr: 5
+high_prr: 70
+
+harm_th: 0.7
+
+n_fft: 1024
+win_length: 256
+hop_length: 32
